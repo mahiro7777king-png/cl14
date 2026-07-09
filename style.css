@@ -1,0 +1,123 @@
+/* ---------- 初期設定 ---------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+
+/* ---------- 全体 ---------- */
+
+#scene{
+    position:relative;
+    width:100vw;
+    height:100vh;
+    overflow:hidden;
+}
+
+/* ---------- 背景 ---------- */
+
+#bg{
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    object-fit:cover;
+
+    display:block;
+
+    pointer-events:none;
+
+    z-index:0;
+}
+/* ---------- 蝶 ---------- */
+
+.butterfly{
+    position:absolute;
+    width:80px;
+    user-select:none;
+    pointer-events:none;
+    animation:fly .8s infinite ease-in-out;
+}
+
+/* ---------- 魚 ---------- */
+
+.fish{
+    position:absolute;
+    width:65px;
+    user-select:none;
+    pointer-events:none;
+    animation:swim 1.2s infinite ease-in-out;
+}
+
+/* ---------- 蝶の動き ---------- */
+
+@keyframes fly{
+
+    0%{
+        transform:translateY(0px) rotate(-5deg);
+    }
+
+    50%{
+        transform:translateY(-8px) rotate(5deg);
+    }
+
+    100%{
+        transform:translateY(0px) rotate(-5deg);
+    }
+
+}
+
+/* ---------- 魚の動き ---------- */
+
+@keyframes swim{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(3px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+
+}
+/* ---------- メッセージ ---------- */
+
+#message{
+    position:absolute;
+    top:20px;
+    left:20px;
+
+    padding:15px 20px;
+
+    background:rgba(255,255,255,0);
+    border-radius:10px;
+
+    color:#13e2ea;
+    #message{
+    font-family: "Kiwi Maru", serif;
+}    z-index:100;
+}
+
+#message h2,
+#message p{
+    margin:0;
+    font-size:24px;
+    #message{
+    font-family: "Kiwi Maru", serif;
+}    font-weight:normal;
+    line-height:1.5;
+}
+
+#message h2{
+    margin-bottom:5px;
+}
